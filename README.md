@@ -31,3 +31,62 @@ Key contributions:
 1. Activate venv:
    ```powershell
    .\.venv\Scripts\Activate.ps1
+2. pip install -r requirements.txt
+3. python scripts/run_pipeline.py
+4. python scripts/verify_predictions_dates.py
+## 🧠 Methodology
+
+The proposed pipeline consists of:
+
+1. **Data Collection**
+   - Historical stock price data (AAPL)
+   - Financial news & social media sentiment
+
+2. **Feature Engineering**
+   - Technical indicators
+   - Sentiment scores using FinBERT
+   - Sentiment–technical divergence features
+
+3. **Market Regime Detection**
+   - Hidden Markov Model (HMM)
+   - Classification into Bull, Bear, and Volatile regimes
+
+4. **Base Models**
+   - ARIMA
+   - Random Forest
+   - XGBoost
+   - LightGBM
+   - CatBoost
+   - LSTM
+
+5. **Regime-Adaptive Ensemble**
+   - Error-based regime-wise weighting
+
+6. **Meta-Learner**
+   - Regime-specific Ridge Regression
+   - Final prediction generation
+
+---
+
+## 📊 Experimental Results
+
+The proposed regime-adaptive meta-ensemble:
+
+- Achieves lower RMSE compared to individual models
+- Demonstrates improved robustness across market regimes
+- Outperforms static ensemble approaches
+
+(See `results/` folder for detailed evaluation outputs.)
+
+---
+
+## 🛠️ Technologies Used
+
+- Python
+- Pandas, NumPy
+- Scikit-learn
+- TensorFlow / Keras
+- HuggingFace Transformers (FinBERT)
+- TA-Lib
+- Matplotlib
+- Hidden Markov Models (hmmlearn)
