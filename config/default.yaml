@@ -1,0 +1,12 @@
+project:
+  name: market-ensemble
+  author: AK
+
+paths:
+  data_raw: data/raw
+  data_processed: data/processed
+  models: models
+  results: results
+
+logging:
+  level: INFO

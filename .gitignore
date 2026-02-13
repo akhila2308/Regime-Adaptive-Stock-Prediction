@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+.venv/
+venv/
+ENV/
+env/
+.env
+
+# Data
+data/
+results/
+models/
+logs/
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# PyTest cache
+.pytest_cache/
+
+# Pipenv / Poetry
+pip-wheel-metadata/
+dist/
+build/
+*.egg-info/
