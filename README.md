@@ -1,7 +1,7 @@
 # Regime-Adaptive Ensemble Learning for Financial Market Forecasting
 
 Project: Regime-Adaptive Ensemble Learning with Multi-Granularity Sentiment Fusion  
-Author: AK
+Author: AKHILA
 
 ## Overview
 This repository implements the pipeline for the IEEE project:
